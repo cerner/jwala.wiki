@@ -22,14 +22,6 @@ Start Tomcat as follows
 # Run Jwala
 Jwala can run by using the war file build in the the above step 
 
-OR 
-
-By downloading the binary from git hub
-https://github.cerner.com/malvern-hs/jwala/releases/download/${RELEASE_NO}/jwala-tomcat-0.0.22.zip
-
-Example:
-https://github.cerner.com/malvern-hs/jwala/releases/download/JWALA-0.0.21/jwala-tomcat-0.0.22.zip
-
 unzip jwala-tomcat-0.0.22.zip to a location
 
 Example
