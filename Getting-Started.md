@@ -4,7 +4,7 @@
 2. [Install JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 3. [Install Gradle](https://docs.gradle.org/current/userguide/installation.html)
 4. 	Clone jwala as follows
-git clone https://github.cerner.com/malvern-hs/jwala.git jwala
+git clone https://github.com/cerner/jwala.git
 5. Build jwala bundle using gradle
       `gradle clean zipJwalaTomcat`
 6. Set JAVA_HOME and run apache tomcat
