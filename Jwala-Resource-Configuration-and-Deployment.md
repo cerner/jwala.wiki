@@ -95,7 +95,7 @@ Jwala properties are the properties defined internal to the Jwala application, 
 
 A sample list of available properties is available in the diagram below.  
 
-![Available properties](/malvern-hs/jwala/wiki/images/properties.png)
+![Available properties](/cerner/jwala/wiki/images/properties.png)
 
 _<Add a UML entity diagram of the domain model.>_
 
@@ -112,7 +112,7 @@ Jwala provides a user interface to
 
 The screen shot below highlights the key functionality of Jwala template editor.
 
-![Jwala Template Editor](/malvern-hs/jwala/wiki/images/template-editor.png)
+![Jwala Template Editor](/cerner/jwala/wiki/images/template-editor.png)
 
 Below is a sample of the UI while editing an Apache HTTPD web server configuration.
 
@@ -143,7 +143,7 @@ _When creating a resource, the user needs to construct the following URL https:/
 
 1\. Creating a resource to a specific JVM.
 
-![Create resource for JVM](/malvern-hs/jwala/wiki/images/create-jvm.png)
+![Create resource for JVM](/cerner/jwala/wiki/images/create-jvm.png)
 
 > <pre>    <span style="color: rgb(34,34,34);">https://localhost:8001/jwala/v1.0/resources/data;</span>
 >     <span style="color: rgb(34,34,34);">jvm=CTO-N9SF-LTST-HEALTH-CHECK-4.0-USMLVV1CTO4900-1</span>
@@ -151,28 +151,28 @@ _When creating a resource, the user needs to construct the following URL https:/
 
 2\. Creating a resource to JVMs.
 
-![Create resource for JVMs](/malvern-hs/jwala/wiki/images/create-resource-jvms.png)
+![Create resource for JVMs](/cerner/jwala/wiki/images/create-resource-jvms.png)
 
 > <pre>    <span style="color: rgb(34,34,34);">https://localhost:8001/jwala/v1.0/resources/data;group=HEALTH%20CHECK%204.0;jvm=*</span>
 >   </pre>
 
 3\. Creating a resource to a web server
 
-![Create resource to a web server](/malvern-hs/jwala/wiki/images/create-webserver.png)
+![Create resource to a web server](/cerner/jwala/wiki/images/create-webserver.png)
 
 > <pre>    <span style="color: rgb(34,34,34);">https://localhost:8001/jwala/v1.0/resources/data;webServer=CTO-N9SF-LTST-HTTP-USMLVV1CTO4900</span>
 >   </pre>
 
 4\. Creating a resource to web servers
 
-![Create resource to web server](/malvern-hs/jwala/wiki/images/create-webserver-resource.png)
+![Create resource to web server](/cerner/jwala/wiki/images/create-webserver-resource.png)
 
 > <pre style="color: rgb(112,112,112);font-size: 14.0px;line-height: 20.0px;">    <span style="color: rgb(34,34,34);">https://localhost:8001/jwala/v1.0/resources/data;group=HEALTH%20CHECK%204.0;webServer=*</span>
 >   </pre>
 
 5. Creating _a resource to a web applications under a specific JVM and group._
 
-![Create resource to web app](/malvern-hs/jwala/wiki/images/create-webapp-resource.png)
+![Create resource to web app](/cerner/jwala/wiki/images/create-webapp-resource.png)
 
 > <pre>    <span style="color: rgb(34,34,34);">https://localhost:8001/jwala/v1.0/resources/data;group=HEALTH%20CHECK%204.0;jvm=JVM-HEALTH-CHECK-4.0-USMLVV1CTO4900-1;</span>
 >     <span style="color: rgb(34,34,34);">webApp=HCT</span>
@@ -183,7 +183,7 @@ _When creating a resource, the user needs to construct the following URL https:/
 
 _6\. Creating a resource to a web application_
 
-![Create resource to web app](/malvern-hs/jwala/wiki/images/create-resource-webapp.png)
+![Create resource to web app](/cerner/jwala/wiki/images/create-resource-webapp.png)
 
 > <pre>    <span style="color: rgb(34,34,34);">https://localhost:8001/jwala/v1.0/resources/data;group=HEALTH%20CHECK%204.0;webApp=*</span>
 >   </pre>
