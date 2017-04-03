@@ -5,8 +5,8 @@ Jwala Authorization features will be based on a FLAG in the vars.properties file
 
 ### vars.properties
 ~~~~properties
-toc.authorization=true
-toc.role.admin=Jwala Administration 
+jwala.authorization=true
+jwala.role.admin=Jwala Administration 
 ~~~~
 Jwala, is configured to use Tomcat realms. Jwala authentication and authorization can be configured using Tomcat Realms. 
 
