@@ -1,7 +1,7 @@
 # Jwala Authentication and Authorization framework
 
 Jwala uses Spring Security framework for authentication and authorization. 
-Jwala Authorization features will be based on a FLAG in the vars.properties file, this will be defaulted to true
+Jwala Authorization features will be based on a flag in the vars.properties file, this will be defaulted to true
 
 ### vars.properties
 ~~~~properties
@@ -32,3 +32,6 @@ Add the following to **tomcat-users.xml**
 
 </tomcat-users>
 ~~~~
+
+## Authorization
+Jwala UI allows 2 levels of authorization based on the assigned roles, viz. non-admin regular user and admin user. If there is no roles assigned and jwala.authorization is set to true. Then, the user will be considered as a non-admin user and will see a disabled "Configuration" tab. Also, delete and generate buttons on the Operations tabs are disabled. An authenticated user without any roles will be abe to do basic operations on JVM like Start, Stop, Thread dump, Heap dump. User will not be able to delete, deploy & generate and delete the JVM. Similar operations apply for web servers. An Authenticated user with the role specified in vars.properties. "Jwala Administrator" in this instance will be able to do all the operations disabled for non-admin users.
